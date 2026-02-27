@@ -1,11 +1,6 @@
-# 🚀 Payment Gateway Async Webhooks
+#  Payment Gateway Async Webhooks
 
-<div align="center">
-
-![Payment Gateway](https://img.shields.io/badge/Payment%20Gateway-Async%20Webhooks-6366f1?style=for-the-badge&logo=stripe&logoColor=white)
-
-> **Enterprise-Grade Async Payment Processing with Webhooks**  
-> Built with modern architecture patterns used by Stripe, Razorpay & PayPal
+ Built with modern architecture patterns used by Stripe, Razorpay & PayPal
 
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express-4.18-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
@@ -19,7 +14,7 @@
 </div>
 
 
-## 📋 Table of Contents
+##  Table of Contents
 
 <details>
 <summary>Click to expand</summary>
@@ -40,7 +35,7 @@
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ### High-Level Overview
 
